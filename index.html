@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+  if (location.hash === '#packages') location.replace('packages/' + location.search);
+</script>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self' https://checkcherry.com https://*.checkcherry.com" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <!-- Google tag (gtag.js) -->
@@ -128,17 +131,17 @@
     "closes": "21:00"
   }],
   "makesOffer": [
-    { "@type": "Offer", "name": "Mango's Luxury Experience", "price": "550", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "3 hours of open-air booth service, unlimited on-site prints, your choice of 2x6 or 4x6 print size, 1 custom template, themed props, standard backdrop, on-site attendant, private online gallery, and free travel across Southwest Florida.", "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
-    { "@type": "Offer", "name": "Mango's Platinum Experience", "price": "650", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "Everything in the Mango's Luxury Experience plus animated GIF creation, a skin-perfecting beauty filter, an upgraded deluxe backdrop of your choice, both 2x6 and 4x6 print sizes, and 2 custom template designs. Our most popular package.", "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
-    { "@type": "Offer", "name": "Mango's Big Kahuna Experience", "price": "1400", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "Our premier all-inclusive package: the full Mango's Platinum Experience with animated GIF creation, a VIP red-carpet entrance with gold stanchions and ropes, a deluxe or premium custom backdrop, a live keychain or magnet station, a Mango Memory Frame loaded with all your photos, and a custom decor enhancement (balloons, arch, or florals).", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Marco Island", "Estero", "Bonita Springs", "Southwest Florida"] } }
+    { "@type": "Offer", "name": "Mango's Luxury Experience", "price": "550", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/packages/", "availability": "https://schema.org/InStock", "description": "3 hours of open-air booth service, unlimited on-site prints, your choice of 2x6 or 4x6 print size, 1 custom template, themed props, standard backdrop, on-site attendant, private online gallery, and free travel across Southwest Florida.", "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
+    { "@type": "Offer", "name": "Mango's Platinum Experience", "price": "650", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/packages/", "availability": "https://schema.org/InStock", "description": "Everything in the Mango's Luxury Experience plus animated GIF creation, a skin-perfecting beauty filter, an upgraded deluxe backdrop of your choice, both 2x6 and 4x6 print sizes, and 2 custom template designs. Our most popular package.", "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
+    { "@type": "Offer", "name": "Mango's Big Kahuna Experience", "price": "1400", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/packages/", "availability": "https://schema.org/InStock", "description": "Our premier all-inclusive package: the full Mango's Platinum Experience with animated GIF creation, a VIP red-carpet entrance with gold stanchions and ropes, a deluxe or premium custom backdrop, a live keychain or magnet station, a Mango Memory Frame loaded with all your photos, and a custom decor enhancement (balloons, arch, or florals).", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Marco Island", "Estero", "Bonita Springs", "Southwest Florida"] } }
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Photo Booth Rental & Entertainment Packages",
     "itemListElement": [
-      { "@type": "Offer", "price": "550", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/#packages", "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience", "serviceType": "Luxury open-air photo booth rental", "description": "Three hours of open-air booth service, unlimited prints, one custom template, themed props, standard backdrop, attendant, instant sharing, and a private gallery." } },
-      { "@type": "Offer", "price": "650", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/#packages", "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience", "serviceType": "Luxury photo booth rental", "description": "Three hours with a skin-perfecting beauty filter, upgraded deluxe backdrop, both print sizes, two custom templates, instant sharing, animated GIFs, and a private gallery." } },
-      { "@type": "Offer", "price": "1400", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/#packages", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience", "serviceType": "All-inclusive photo booth and event entertainment", "description": "The Platinum Experience plus VIP red carpet, premium backdrop, live keychain or magnet station, Mango Memory Frame, and custom décor." } },
+      { "@type": "Offer", "price": "550", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/packages/", "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience", "serviceType": "Luxury open-air photo booth rental", "description": "Three hours of open-air booth service, unlimited prints, one custom template, themed props, standard backdrop, attendant, instant sharing, and a private gallery." } },
+      { "@type": "Offer", "price": "650", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/packages/", "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience", "serviceType": "Luxury photo booth rental", "description": "Three hours with a skin-perfecting beauty filter, upgraded deluxe backdrop, both print sizes, two custom templates, instant sharing, animated GIFs, and a private gallery." } },
+      { "@type": "Offer", "price": "1400", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/packages/", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience", "serviceType": "All-inclusive photo booth and event entertainment", "description": "The Platinum Experience plus VIP red carpet, premium backdrop, live keychain or magnet station, Mango Memory Frame, and custom décor." } },
       { "@type": "Offer", "availability": "https://schema.org/InStock", "url": "https://mangosphotobooth.com/#memory-station", "itemOffered": { "@type": "Service", "name": "Mango's Live Memory Station Add-On", "serviceType": "Photo keychain and acrylic magnet station", "description": "On-site custom photo keychains and acrylic magnets made as take-home favors during the event." } }
     ]
   }
@@ -187,7 +190,7 @@
   <nav class="hdr-nav" aria-label="Primary">
     <a href="#events" class="hdr-link">Events</a>
     <a href="#how" class="hdr-link">How It Works</a>
-    <a href="#packages" class="hdr-link">Packages</a>
+    <a href="packages/" class="hdr-link">Packages</a>
     <a href="#backdrops" class="hdr-link">Backdrops</a>
     <a href="gallery/index.html" class="hdr-link">Gallery</a>
     <a href="blog/" class="hdr-link">Blog</a>
@@ -205,7 +208,7 @@
   <div class="hdr-mobile" id="hdr-mobile">
     <a href="#events">Events</a>
     <a href="#how">How It Works</a>
-    <a href="#packages">Packages</a>
+    <a href="packages/">Packages</a>
     <a href="#backdrops">Backdrops</a>
     <a href="gallery/index.html">Gallery</a>
     <a href="blog/">Blog</a>
@@ -379,6 +382,7 @@
     <h2 class="sec-title">Choose your<br /><span class="t-italic text-gradient-gold">experience.</span></h2>
     <p class="sec-lede">Three all-inclusive packages &mdash; each with 3 hours of service, unlimited prints, and free travel across Southwest Florida. Compare what&rsquo;s included and lock in your date.</p>
   </div>
+  <!-- package-options:start -->
   <div class="pkg2-grid">
     <span id="packages" aria-hidden="true"></span>
 
@@ -470,6 +474,7 @@
       <a class="btn btn-gold" href="https://mangos-photo-booth-and-entertainment.checkcherry.com/reservation" target="_blank" rel="noopener noreferrer" data-loc="memory-station">Add to Your Event</a>
     </div>
   </article>
+  <!-- package-options:end -->
 </section>
 
 <!-- ============================================================
