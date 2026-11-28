@@ -373,7 +373,9 @@ body.bw-gallery .simg-img { filter: grayscale(1) contrast(1.05); }
 /* ============================================================
    PACKAGES (comparison cards)
    ============================================================ */
-.packages { background: var(--ink-2); }
+.packages { position: relative; background: var(--ink-2); }
+/* Keep existing Packages links usable from every page and shared URL. */
+#packages { position: absolute; inset: 0 auto auto 0; scroll-margin-top: 72px; }
 .memory-feature { width: 100%; max-width: 1240px; margin: 3.5rem auto 0; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(280px,.8fr);
   overflow: hidden; border: 1px solid var(--line-strong); border-radius: 22px; background: var(--ink);
   box-shadow: 0 24px 70px -48px rgba(16,46,75,.55); }
@@ -680,8 +682,21 @@ body.bw-gallery .simg-img { filter: grayscale(1) contrast(1.05); }
      shove the menu button off-canvas. Drop the redundant header CTA (it still lives,
      highlighted, inside the burger menu) and right-size the logo for small screens. */
   .hdr-cta { display: none; }
-  .hdr-brand img { height: 88px; }
-  .hdr-solid .hdr-brand img { height: 74px; }
+  .hdr, .hdr-solid {
+    background: transparent; backdrop-filter: none; border: 0; box-shadow: none;
+    padding: max(8px, env(safe-area-inset-top)) 12px 6px;
+    pointer-events: none;
+  }
+  .hdr-brand, .hdr-burger, .hdr-mobile { pointer-events: auto; }
+  .hdr-brand img, .hdr-solid .hdr-brand img { height: 48px; }
+  .hdr-burger {
+    width: 44px; height: 44px; align-items: center; justify-content: center;
+    border-radius: 50%; background: #f7f2e8;
+    box-shadow: 0 1px 5px rgba(16,46,75,.18);
+  }
+  .hdr-burger span { width: 20px; }
+  .pkg2-grid { position: relative; }
+  #packages { scroll-margin-top: calc(66px + env(safe-area-inset-top)); }
   .memory-feature { margin-top: 2rem; border-radius: 18px; }
   .memory-feature-media { min-height: 0; aspect-ratio: 4/3; }
   .memory-feature-copy { padding: 1.65rem 1.15rem 1.9rem; }
