@@ -374,14 +374,10 @@ body.bw-gallery .simg-img { filter: grayscale(1) contrast(1.05); }
    PACKAGES (comparison cards)
    ============================================================ */
 .packages { position: relative; background: var(--ink-2); }
-.package-options { padding-top: 200px; }
-.package-options .pkg2-grid { margin-top: 0; }
-.package-options .pkg2-card { opacity: 1; transform: none; }
-@media (max-width: 600px) {
-  main.package-options { padding-top: calc(66px + env(safe-area-inset-top)); }
-}
 /* Keep existing Packages links usable from every page and shared URL. */
-#packages { position: absolute; inset: 0 auto auto 0; scroll-margin-top: 72px; }
+#packages { scroll-margin-top: 178px; }
+#packages:target { opacity: 1; transform: none; transition: none; }
+html:has(#packages:target) { scroll-behavior: auto; }
 .memory-feature { width: 100%; max-width: 1240px; margin: 3.5rem auto 0; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(280px,.8fr);
   overflow: hidden; border: 1px solid var(--line-strong); border-radius: 22px; background: var(--ink);
   box-shadow: 0 24px 70px -48px rgba(16,46,75,.55); }

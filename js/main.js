@@ -280,20 +280,23 @@
     onScroll();
   });
 
-  /* ---------- Hero packages CTA: land on the pricing cards ---------- */
-  run('packages-anchor', function () {
-    document.querySelectorAll('a.btn-packages[href="#packages"]').forEach(function (link) {
-      link.addEventListener('click', function (e) {
-        var target = document.getElementById('packages');
-        if (!target) return;
-        e.preventDefault();
-        var header = document.getElementById('site-header');
-        var offset = header ? header.getBoundingClientRect().height + 12 : 84;
-        var top = target.getBoundingClientRect().top + window.scrollY - offset;
-        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
-        window.history.replaceState(null, '', '#packages');
-      });
+  // A shared fragment can arrive before fonts and the responsive hero settle.
+  // Align once after layout settles, unless the visitor has already interacted.
+  run('packages-arrival', function () {
+    var card = document.getElementById('packages');
+    if (!card || location.hash !== '#packages') return;
+    var cancelled = false;
+    var inputs = ['pointerdown', 'wheel', 'touchstart', 'keydown'];
+    function cancel() { cancelled = true; }
+    inputs.forEach(function (event) {
+      window.addEventListener(event, cancel, { passive: true });
     });
+    window.addEventListener('load', function () {
+      document.fonts.ready.then(function () {
+        inputs.forEach(function (event) { window.removeEventListener(event, cancel); });
+        if (!cancelled && location.hash === '#packages') card.scrollIntoView({ behavior: 'instant' });
+      });
+    }, { once: true });
   });
 
   /* ---------- Analytics: send UI engagement and conversion intent to GA4 ---------- */

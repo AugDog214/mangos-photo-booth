@@ -34,7 +34,7 @@
     "summary": "Mango’s three-hour packages are $550, $650 and $1,400, including travel across our Southwest Florida service area. The choice comes down to what you want guests to take home and how you want the booth to look.",
     "image": "hero-wedding-181529.webp",
     "alt": "Floral wedding backdrop with a glowing Happily Ever After sign",
-    "service": "packages",
+    "service": "index.html#packages",
     "cta": "Compare package details",
     "sections": [
       [

@@ -96,9 +96,9 @@ ${p.keywords ? `<meta name="keywords" content="${p.keywords}" />\n` : ""}<meta n
 <meta property="og:url" content="${url}" />
 <meta property="og:image" content="${p.socialImage || OG_IMG}" />
 <meta property="og:image:secure_url" content="${p.socialImage || OG_IMG}" />
-<meta property="og:image:type" content="${p.socialType || "image/jpeg"}" />
-<meta property="og:image:width" content="${p.socialWidth || (p.socialImage ? 1200 : 1536)}" />
-<meta property="og:image:height" content="${p.socialHeight || (p.socialImage ? 630 : 1024)}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="${p.socialImage ? 1200 : 1536}" />
+<meta property="og:image:height" content="${p.socialImage ? 630 : 1024}" />
 <meta property="og:image:alt" content="${p.socialAlt || "Mango's Photo Booth & Entertainment — luxury photo booth rental in Southwest Florida"}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${p.ogTitle || p.title}" />
@@ -110,7 +110,7 @@ ${p.keywords ? `<meta name="keywords" content="${p.keywords}" />\n` : ""}<meta n
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" />
 
-<link rel="stylesheet" href="${prefix}css/styles.css?v=${p.slug === "packages" ? "20261128-packages" : "20261114-blog"}" />
+<link rel="stylesheet" href="${prefix}css/styles.css?v=20261114-blog" />
 
 ${p.blog ? `<link rel="stylesheet" href="${prefix}css/blog.css" />` : ""}
 <noscript><style>
@@ -137,7 +137,7 @@ function header(prefix = "../") {
   <nav class="hdr-nav" aria-label="Primary">
     <a href="${prefix}index.html#events" class="hdr-link">Events</a>
     <a href="${prefix}index.html#how" class="hdr-link">How It Works</a>
-    <a href="${prefix}packages/" class="hdr-link">Packages</a>
+    <a href="${prefix}index.html#packages" class="hdr-link">Packages</a>
     <a href="${prefix}index.html#backdrops" class="hdr-link">Backdrops</a>
     <a href="${prefix}gallery/index.html" class="hdr-link">Gallery</a>
     <a href="${prefix}blog/" class="hdr-link">Blog</a>
@@ -155,7 +155,7 @@ function header(prefix = "../") {
   <div class="hdr-mobile" id="hdr-mobile">
     <a href="${prefix}index.html#events">Events</a>
     <a href="${prefix}index.html#how">How It Works</a>
-    <a href="${prefix}packages/">Packages</a>
+    <a href="${prefix}index.html#packages">Packages</a>
     <a href="${prefix}index.html#backdrops">Backdrops</a>
     <a href="${prefix}gallery/index.html">Gallery</a>
     <a href="${prefix}blog/">Blog</a>
@@ -254,7 +254,7 @@ function buildSchema(p) {
       "price": "550",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "url": SITE + "/packages/",
+      "url": SITE + "/#packages",
       "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience", "serviceType": "Luxury open-air photo booth rental", "description": "Three hours of open-air booth service, unlimited prints, one custom template, themed props, standard backdrop, attendant, instant sharing, and a private gallery." }
     },
     {
@@ -262,7 +262,7 @@ function buildSchema(p) {
       "price": "650",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "url": SITE + "/packages/",
+      "url": SITE + "/#packages",
       "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience", "serviceType": "Luxury photo booth rental", "description": "Three hours with the Luxury Experience plus a skin-perfecting beauty filter, upgraded deluxe backdrop, both print sizes, two custom templates, instant sharing, animated GIFs, and a private gallery." }
     },
     {
@@ -270,7 +270,7 @@ function buildSchema(p) {
       "price": "1400",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "url": SITE + "/packages/",
+      "url": SITE + "/#packages",
       "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience", "serviceType": "All-inclusive photo booth and event entertainment", "description": "The Platinum Experience plus VIP red carpet, premium backdrop, live keychain or magnet station, Mango Memory Frame, and custom décor." }
     },
     {
@@ -377,7 +377,7 @@ ${header()}
     <p class="page-lead">${p.lead}</p>
     <div class="page-actions">
       <a class="btn btn-gold btn-packages" href="${bookingHref}"${bookingAttrs} data-analytics-action="primary-hero-cta" data-loc="page-hero">${p.bookingLabel || "Book Now"}</a>
-      <a class="btn btn-ghost" href="../packages/" data-analytics-action="view-packages" data-loc="page-hero">View Packages</a>
+      <a class="btn btn-ghost" href="../index.html#packages" data-analytics-action="view-packages" data-loc="page-hero">View Packages</a>
     </div>
   </div>
 
@@ -420,7 +420,7 @@ const PACKAGES_PROSE = `    <h2>Our packages</h2>
       <li><strong>Mango's Platinum Experience — $650 (most popular).</strong> Everything in Luxury, elevated with animated GIF creation, a skin-perfecting beauty filter, an upgraded deluxe backdrop, both print sizes, and a second custom template design.</li>
       <li><strong>Mango's Big Kahuna Experience — $1,400.</strong> Our premier all-inclusive experience: the full Platinum Experience with animated GIF creation, plus a VIP red-carpet entrance, a premium custom backdrop, a live keychain or magnet station, a Mango Memory Frame loaded with all your photos, and a custom decor enhancement.</li>
     </ul>
-    <p>Want take-home favors on the Luxury or Platinum experience? Add a <strong>Live Keychain or Magnet Memory Station</strong> to any package. See full details on the <a href="../packages/">packages page</a>, or <a href="../index.html#book">check your date</a> to lock in your booking.</p>`;
+    <p>Want take-home favors on the Luxury or Platinum experience? Add a <strong>Live Keychain or Magnet Memory Station</strong> to any package. See full details on the <a href="../index.html#packages">packages page</a>, or <a href="../index.html#book">check your date</a> to lock in your booking.</p>`;
 
 // ---------- page data ----------
 const PAGES = [];
@@ -735,20 +735,4 @@ for (const p of PAGES) {
   console.log("wrote " + p.slug + "/index.html");
 }
 require("./scripts/build-blog")({ root: __dirname, site: SITE, head, header, footer });
-// The homepage owns the package descriptions, prices, and booking links.
-const home = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
-const options = home.match(/<!-- package-options:start -->([\s\S]+?)<!-- package-options:end -->/);
-if (!options) throw new Error("Missing homepage package options");
-const packageHead = head({
-  slug: "packages", title: "Photo Booth Packages | Mango’s Photo Booth",
-  description: "Compare Mango’s Luxury, Platinum and Big Kahuna photo booth packages. Three-hour packages start at $550 in Southwest Florida.",
-  socialImage: SITE + "/assets/package-mangos-luxury.png", socialType: "image/png",
-  socialWidth: 1254, socialHeight: 1254, socialAlt: "Mango’s Luxury Experience"
-});
-const packagePage = packageHead + header() +
-  '<main id="main" class="section packages package-options" aria-label="Photo booth packages" data-analytics-section="packages">' +
-  options[1].replaceAll('src="assets/', 'src="../assets/').replace('loading="lazy"', 'fetchpriority="high"') +
-  '</main>' + footer("../");
-fs.mkdirSync(path.join(__dirname, "packages"), { recursive: true });
-fs.writeFileSync(path.join(__dirname, "packages/index.html"), packagePage);
 console.log("Done. " + count + " pages generated.");

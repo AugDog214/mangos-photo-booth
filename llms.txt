@@ -36,6 +36,6 @@
 
 ## Key pages
 - [Gallery](https://mangosphotobooth.com/gallery/)
-- [Packages](https://mangosphotobooth.com/packages/)
+- [Packages](https://mangosphotobooth.com/#packages)
 - [How It Works](https://mangosphotobooth.com/#how)
 - [Check Availability](https://mangosphotobooth.com/#book)
