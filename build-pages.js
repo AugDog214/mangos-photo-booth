@@ -113,7 +113,8 @@ ${p.keywords ? `<meta name="keywords" content="${p.keywords}" />\n` : ""}<meta n
 <link rel="stylesheet" href="${prefix}css/styles.css?v=20261114-blog" />
 
 ${p.blog ? `<link rel="stylesheet" href="${prefix}css/blog.css" />` : ""}
-<noscript><style>
+${p.planner ? `<link rel="stylesheet" href="${prefix}css/room-planner.css" />
+<script type="module" src="${prefix}js/room-planner.js"></script>\n` : ""}<noscript><style>
   .sec-head, .foot-cta { opacity: 1 !important; transform: none !important; }
 </style></noscript>
 

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "photo-booth-booking-checklist",
+    "published": "2026-12-13",
+    "category": "Hotel & corporate events",
+    "title": "What should a hotel or corporate planner ask before booking a photo booth?",
+    "summary": "Compare quotes with eight questions, check Mango’s setup dimensions and try 11 booth positions across five interactive event floor plans.",
+    "cover": "corporate-photo-booth-brief",
+    "alt": "Guests posing at Mango’s open-air photo booth against a gold backdrop",
+    "planner": true
+  },
+  {
     "slug": "hotel-photo-booth-setup",
     "published": "2026-11-14",
     "category": "Hotel events",
@@ -134,7 +144,7 @@
     "published": "2026-11-14",
     "category": "Guest capacity",
     "title": "How many guests can one photo booth serve?",
-    "summary": "At Mango’s, a guest-count charge applies only to events with more than 50 guests. To plan booth time, also consider how many people want individual photos and when they’ll have a chance to take them.",
+    "summary": "Mango’s charges extra by guest count only for photo keychains at events with more than 50 guests. To plan booth time, consider how many groups will visit and when.",
     "image": "event-party-friends-01.webp",
     "alt": "Four friends sharing one turn at the photo booth",
     "service": "index.html#book",
@@ -142,7 +152,7 @@
     "sections": [
       [
         "Does Mango’s charge more for over 50 guests?",
-        "Yes. Our three-hour packages start at $550 for Luxury, $650 for Platinum and $1,400 for Big Kahuna. For events with more than 50 guests, the additional charge depends on your guest count. Send us your expected headcount and preferred package so we can quote the total.",
+        "Only for photo keychains. Our three-hour packages start at $550 for Luxury, $650 for Platinum and $1,400 for Big Kahuna. If you choose keychains and expect more than 50 guests, we calculate the additional keychain charge from your headcount. Send us your expected attendance and preferred package for a quote.",
         "For example, if you expect 80 people at your reception, use 80 when requesting pricing. For planning the booth schedule, it also helps to know whether you expect guests to pose in couples, families or individual portraits."
       ],
       [

@@ -11,7 +11,7 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
   const name = "Mango's Photo Booth & Entertainment";
   const indexTitle = 'Event planning guides';
   const description = 'Southwest Florida photo booth guides for hotel planners, couples and hosts. Compare prices, plan your timeline and choose guest favors.';
-  const imagePath = post => 'assets/blog/' + post.slug + '.jpg';
+  const imagePath = post => 'assets/blog/' + (post.cover || post.slug) + '.jpg';
   const permalink = post => blog + post.slug + '/';
 
   function page(post, content) {
@@ -34,7 +34,8 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
     const markup = head({
       title: escapeText(title) + ' | Mango’s Photo Booth', ogTitle: escapeText(title),
       description: escapeText(schema.description), slug: post ? 'blog/' + post.slug : 'blog',
-      socialImage: schema.image, socialAlt: escapeText(image.alt), article: Boolean(post), blog: true
+      socialImage: schema.image, socialAlt: escapeText(image.alt), article: Boolean(post), blog: true,
+      planner: post?.planner
     }, prefix) + header(prefix) + '<main id="main" class="journal">' + content +
       '</main>\n<script type="application/ld+json">' + JSON.stringify(schema).replaceAll('<', '\\u003c') +
       '</script>\n' + footer(prefix);
@@ -53,6 +54,14 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
     <h1>Event planning guides</h1><p class="journal-intro">Photo booth advice for hosts and event planners in Southwest Florida.</p>
     ${card(articles[0], true)}<div class="journal-grid">${articles.slice(1).map(p => card(p)).join('')}</div></div>`);
   for (const post of articles) {
+    if (post.planner) {
+      const template = fs.readFileSync(path.join(__dirname, 'booking-checklist.html'), 'utf8');
+      page(post, template.replace('{{title}}', escapeText(post.title))
+        .replace('{{cover}}', imagePath(post)).replace('{{alt}}', escapeText(post.alt))
+        .replace('{{date}}', post.published)
+        .replace('{{displayDate}}', new Date(post.published + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })));
+      continue;
+    }
     const service = '../../' + post.service + (post.service.includes('#') ? '' : '/');
     const sections = post.sections.map(([heading, ...paragraphs]) =>
       '<section><h2>' + escapeText(heading) + '</h2>' +
