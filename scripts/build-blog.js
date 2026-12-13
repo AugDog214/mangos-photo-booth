@@ -62,6 +62,7 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
         .replace('{{displayDate}}', new Date(post.published + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })));
       continue;
     }
+    const related = articles.find(article => article.slug === post.related);
     const service = '../../' + post.service + (post.service.includes('#') ? '' : '/');
     const sections = post.sections.map(([heading, ...paragraphs]) =>
       '<section><h2>' + escapeText(heading) + '</h2>' +
@@ -76,7 +77,7 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
       <h1>${escapeText(post.title)}</h1><p class="journal-intro">${escapeText(post.summary)}</p>
       <p class="journal-byline">By Mango’s Photo Booth &amp; Entertainment · <time datetime="${escapeText(post.published)}">${new Date(post.published + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}</time></p></header>
       <img class="journal-cover" src="../../${imagePath(post)}" width="1200" height="630" alt="${escapeText(post.alt)}">
-      <div class="journal-copy">${post.linkToPlanner ? '<p><a href="../photo-booth-booking-checklist/#planner"><u>Try the interactive room planner</u></a> to compare booth positions and check the setup measurements.</p>' : ''}${sections}${sources}
+      <div class="journal-copy">${post.linkToPlanner ? '<p><a href="../photo-booth-booking-checklist/#planner"><u>Try the interactive room planner</u></a> to compare booth positions and check the setup measurements.</p>' : ''}${sections}${sources}${related ? '<p>Read next &middot; <a href="../' + escapeText(related.slug) + '/">' + escapeText(related.title) + '</a></p>' : ''}
       <p class="journal-actions"><a class="btn btn-gold" href="${service}">${escapeText(post.cta)}</a>
       <a href="../">All planning guides</a></p></div></article>`);
   }
