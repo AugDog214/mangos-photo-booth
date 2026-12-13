@@ -140,7 +140,7 @@ function header(prefix = "../") {
     <a href="${prefix}index.html#packages" class="hdr-link">Packages</a>
     <a href="${prefix}index.html#backdrops" class="hdr-link">Backdrops</a>
     <a href="${prefix}gallery/index.html" class="hdr-link">Gallery</a>
-    <a href="${prefix}blog/" class="hdr-link">Blog</a>
+    <a href="${prefix}blog/" class="hdr-link">Blogs</a>
     <a href="${prefix}index.html#faq" class="hdr-link">FAQ</a>
   </nav>
 
@@ -158,7 +158,7 @@ function header(prefix = "../") {
     <a href="${prefix}index.html#packages">Packages</a>
     <a href="${prefix}index.html#backdrops">Backdrops</a>
     <a href="${prefix}gallery/index.html">Gallery</a>
-    <a href="${prefix}blog/">Blog</a>
+    <a href="${prefix}blog/">Blogs</a>
     <a href="${prefix}index.html#faq">FAQ</a>
     <a class="hdr-mobile-cta" href="https://mangos-photo-booth-and-entertainment.checkcherry.com/reservation" target="_blank" rel="noopener noreferrer" data-loc="mobile-menu">Book Now</a>
   </div>

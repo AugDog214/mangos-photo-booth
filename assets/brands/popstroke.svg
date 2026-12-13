@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 278" fill="#707070" fill-rule="evenodd">
+  <defs>
+    <path id="p" d="M0 1h38q9 0 9 9v52q0 9-9 9H12v44H0Zm12 11v48h23V12Z"/>
+    <path id="o" d="M9 1h32q9 0 9 9v96q0 9-9 9H9q-9 0-9-9V10q0-9 9-9Zm3 11v92h26V12Z"/>
+  </defs>
+  <use href="#p"/>
+  <use href="#o" x="64"/>
+  <use href="#p" x="133"/>
+  <path d="M199 10q0-9 9-9h28q9 0 9 9v27h-12V12h-22v21l30 36q4 5 4 10v27q0 9-9 9h-28q-9 0-9-9V77h12v27h22V79l-30-36q-4-5-4-10Z"/>
+  <rect x="256" y="1" width="62" height="14" rx="7"/>
+  <path d="M277 13h10l-3 12h-1l-15 135-7-.8 15-135h-1Z"/>
+  <path d="m264 164-10 106" stroke="#707070" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="303" cy="33" r="8.5"/>
+  <path d="M329 115V1h38q9 0 9 9v43q0 9-9 9h-7l19 53h-13l-20-60q-1-4 3-4h15V12h-23v103Z"/>
+  <use href="#o" x="399"/>
+  <path d="M474 1h12v46l22-46h13l-26 55 29 59h-13l-25-50v50h-12ZM541 1h39v11h-27v39h24v11h-24v42h27v11h-39Z"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 225" fill="#707070">
+  <mask id="crest" maskUnits="userSpaceOnUse" x="0" y="0" width="98" height="144" fill="white">
+    <path d="M56 4Q65-6 71 5L82 9 80 12Q91 22 90 40L93 38Q91 57 86 63L89 62Q86 72 81 80Q78 92 96 88Q91 109 65 98L48 96Q39 101 27 100Q3 110 0 87Q22 98 20 76V64Q20 57 25 53Q19 51 21 44L9 41 12 37 22 38Q25 33 30 34L25 32 16 35 11 22 26 15 28 8 46 6 44 3Z"/>
+    <g fill="black">
+      <path d="M51 8 55 15Q72 20 70 34Q69 40 60 45Q68 30 54 23Q64 38 49 42Q58 37 54 28L50 36 41 38 46 40 36 41 27 28 24 30 17 31 19 25 15 24 29 17 38 17 36 13 30 12Z"/>
+      <path d="M58 7Q66-3 69 10Q62 4 62 9L66 15Q57 13 58 7ZM71 10Q91 16 82 44L81 38Q75 53 63 55L56 62Q57 52 68 45L66 49Q83 31 70 20L75 22Z"/>
+      <path d="M14 40 23 41Q30 33 36 38Q26 38 25 44ZM24 46Q28 41 33 43L54 42Q46 46 34 48L26 52Q23 51 24 46Z"/>
+      <path d="M5 93Q24 101 24 77V64Q24 55 37 51L62 41Q56 48 38 55C22 62 38 97 15 97Z"/>
+      <path d="M27 97Q37 92 34 72Q34 58 44 56Q38 63 38 78L42 73Q44 94 27 97ZM47 55Q43 87 67 92Q51 77 54 50ZM61 66Q78 56 83 51Q82 58 69 65L73 65Q62 85 91 92Q80 105 65 88L64 74 61 77Z"/>
+    </g>
+    <path d="m30 13 6 1-4 2Zm4 11 7 9-6-4Z"/>
+    <path d="M3 101 19 111 13 111 16 120Q31 121 26 113L22 110 28 105 34 111 31 112 33 119 44 118 45 110 38 107 48 99 58 107 51 110 52 118 64 119 66 112 63 111 69 105 75 110 71 113Q66 121 81 120L84 111 78 111 94 101Q84 120 83 142H13Q12 120 3 101Z"/>
+    <path fill="black" d="M17 126Q48 123 80 126L78 137H19Z"/>
+    <path d="M25 128h7v6h-7Zm20-1h7v6h-7Zm20 1h7v6h-7Z"/>
+    <circle cx="38" cy="131" r="2"/><circle cx="59" cy="131" r="2"/>
+  </mask>
+  <rect x="0" y="0" width="98" height="144" transform="translate(241 1)" mask="url(#crest)"/>
+  <text x="290" y="217" text-anchor="middle" font-family="Times New Roman, serif" font-size="49" font-weight="bold" letter-spacing="2" textLength="574" lengthAdjust="spacingAndGlyphs">THE RITZ-CARLTON</text>
+</svg>

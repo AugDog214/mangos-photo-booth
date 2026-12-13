@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 175 48" fill="#707070" fill-rule="evenodd">
+  <path d="M0 0h4v21h11v2H0Z
+    M18 0h4v15q0 7 6.5 7T35 15V0h2v15q0 9-9.5 9T18 15Z
+    M42 23V0h4l9 16 9-16h4v23h-4V5L54 24 44 5v18Z
+    M74 0h4v23h-4Z M84 23V0h2l15 16V0h2v24h-1L86 6v17Z
+    M107 23 117 0h2l10 23h-4.5l-3-7h-9l-3 7Z M113.3 14h7.4L117 5Z
+    M132 23V0h8q8.2 0 8.2 6.4 0 4.7-5.5 6.1l8 10.5h-5l-7.3-10H136v10Z
+    M136 2v9h3.4q4.6 0 4.6-4.5T139.4 2Z
+    M151.5 0h5l7 10.8L170 0h3l-9 13v10h-4V13Z"/>
+  <text x="86.5" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.65">HOTEL &amp; CO.</text>
+</svg>
