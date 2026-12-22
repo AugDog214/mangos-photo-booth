@@ -1,5 +1,24 @@
 # Mango's Photo Booth — security maintenance
 
+## December 22, 2026 owner decisions and release gates
+
+1. NEEDS APPROVAL — Push only reviewed tracked changes to a PR. Keep existing unrelated edits and the local prototype out. Dispatch security on the branch and review the static job and both CodeQL jobs. Verify the alert result before a separate production decision. Do not merge split CodeQL updates. Review superseded PRs after publication. Check the live commit, routes, widget and scans again after release.
+2. NEEDS APPROVAL — In repository security settings confirm the dependency graph, enable Dependabot alerts and security updates, and retain weekly version updates. Keep automatic merging off. After a successful PR, require the exact observed static and both CodeQL check names on main, require PRs with zero mandatory reviewers, prohibit force pushes and deletion. Test the sole maintainer merge path. Do not duplicate CodeQL default setup. Push scans cannot gate an already started Pages deployment.
+3. Weekly, review PRs and failed runs including managed Pages artifact warnings. Monthly, recheck maintainers, integrations, alerts, widget fields, consent and retention. Quarterly, review certificate renewal, DNS, response headers, third-party domains and release recovery. Keep the separate upload prototype offline pending test framework remediation and a separate activation review.
+4. Ask CheckCherry to verify server validation, body limits, rate and duplicate controls, bot challenges, mail escaping, export formula handling, error redaction, access and deletion. In a provider sandbox confirm script failure cannot put personal data in a query string. Verify confirmations and payment handling with authorized test records only.
+5. NEEDS APPROVAL — Keep GitHub Pages and existing DNS for now. GoDaddy authoritative DNS, GitHub Pages addresses, Google MX, SPF and DMARC observed. DKIM selector and DNSSEC require owner verification. A Cloudflare Free proxy can add [response transforms](https://developers.cloudflare.com/rules/transform/response-header-modification/), edge filtering, DDoS mitigation and [one rate rule with limited managed rules](https://developers.cloudflare.com/waf/). This cannot protect direct vendor submissions. Avoid blanket bot challenges or HTML cache overrides. No paid service needed for this proposal.
+6. Before any migration export the full zone including mail, selectors, verification records and TTLs. Plan DNSSEC and rollback, preserve mail as DNS-only, verify Pages domain ownership, strict origin TLS and certificate renewal. Test mail, redirects, crawler access and bookings before cutover. A mistake can interrupt email or the site.
+7. At a supported edge start with nosniff, strict-origin-when-cross-origin, restricted camera, microphone and location, and test framing restrictions. Candidate Content-Security-Policy-Report-Only for staging follows. Inspect violations locally across booking, gallery, embedded content and analytics before enforcing. Inventory inline script hashes and vendor destinations first. Keep current enforced baseline. Avoid collecting sensitive report URLs. Consider short apex-only HSTS only after HTTPS and rollback checks.
+
+```text
+base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://checkcherry.com https://*.checkcherry.com; script-src 'self' https://www.googletagmanager.com https://mangos-photo-booth-and-entertainment.checkcherry.com
+```
+
+The candidate deliberately leaves images, fonts, connections and frames unrestricted during discovery. Inline scripts will produce reports. Never enforce this draft as written.
+
+### Historical October record
+
+
 Date: 2026-10-26. Applies only to this static GitHub Pages website.
 The owner authorized this release on 2026-10-26. Release evidence is recorded in `PROJECT_STATUS.md`. Future publications and account changes require appropriate owner authorization; this release does not authorize DNS or protected-setting changes.
 

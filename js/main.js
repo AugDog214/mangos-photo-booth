@@ -334,7 +334,7 @@
         });
       }
 
-      if (href.indexOf('checkcherry.com') !== -1) {
+      if (a.origin === 'https://mangos-photo-booth-and-entertainment.checkcherry.com') {
         track('book_click', { location: location, section_name: sectionName });
       } else if (href.indexOf('tel:') === 0) {
         track('call_click', { location: location, section_name: sectionName });

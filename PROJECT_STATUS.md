@@ -1,5 +1,10 @@
 # Project Status
 
+## December 22, 2026 | Codex | Local security review
+
+Local only on security/mangos-comprehensive-hardening. Updated .github/workflows/security.yml, .github/dependabot.yml, js/main.js, scripts/security-check.mjs, the three SECURITY reports and this handoff. Refreshed the ignored upload-api package manifest and lock locally. Preserved pre-existing work. Generator, checks, browser navigation, typecheck and 33 isolated tests passed. Three dev audit entries remain. Hosted checks and provider delivery unverified. Next review the patch and authorize a PR separately from deployment. No commit, push or remote settings change.
+
+
 ## Expanded event gallery, November 14, 2026
 
 Codex added eleven existing optimized event photos to gallery/index.html, bringing the gallery to twenty images. Nine wedding setup and guest photos and two additional group photos are interleaved with the birthday collection. Updated gallery copy and image structured data to describe the broader collection. Added descriptive alternative text and dimensions on new images. Focused static review found no executable-code or permission changes. Local checks passed across 22 pages; browser verified all 20 gallery images loaded, matching image schema, no mobile overflow and a clean console. Desktop and mobile previews inspected. Publication underway.

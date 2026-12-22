@@ -1,5 +1,33 @@
 # Mango's Photo Booth — security improvements
 
+## December 22, 2026 proposed changes
+
+Local branch security/mangos-comprehensive-hardening. The following table separates local results from remote state.
+
+| Measure | Before | After local work |
+|---|---|---|
+| Public dependency audit | No npm project | NOT APPLICABLE |
+| Ignored development tree, critical / high / moderate affected nodes | 3 / 6 / 2 | VERIFIED 2 / 0 / 1, full audit still fails |
+| Production-only audit of that tree | 0 | VERIFIED 0 |
+| Actions | checkout and setup-node v4 targeting Node 20 | IMPLEMENTED BUT UNVERIFIED v7.0.1 and v7.2.0 with Node 24 |
+| CodeQL | JS/TS 4.39.1, one open alert | PENDING DEPLOYMENT paired 4.39.7, JS/TS and Actions, main pushes added |
+| Secret scanning and push protection | Enabled | EXISTING unchanged |
+| Dependabot alerts and security updates | Both disabled | NEEDS APPROVAL |
+| Main protection | None | NEEDS APPROVAL |
+| Booking analytics | Domain substring | FIXED LOCALLY exact HTTPS tenant origin |
+| Booking and customer data | Hosted widget | EXISTING unchanged, provider controls BLOCKED BY ACCESS |
+| HTTP headers and HTTPS | Partial HTML policies, HTTPS enforced | EXISTING unchanged |
+| Build and functionality | Static build, booking links | VERIFIED generated HTML unchanged, simulation only |
+
+The security workflow keeps read access, nonpersistent checkout, job timeouts and code scanning write access only in the scanning job. No deployment permission or npm caching. Official release commit verification checked for [checkout](https://github.com/actions/checkout/releases/tag/v7.0.1), [setup-node](https://github.com/actions/setup-node/releases/tag/v7.2.0) and [CodeQL](https://github.com/github/codeql-action/releases/tag/v4.39.7). The Dependabot group targets both CodeQL paths. The local check rejects unequal pins even if a future update splits them. Managed Pages publishing is unchanged.
+
+The security script now checks all three browser files, form policies and HTTPS reservation origins on every booking page. Negative fixtures rejected a wrong host, permissive form policy and divergent pins. Both YAML files parsed. Hosted workflow execution, actual Dependabot grouping and GitHub alert closure are IMPLEMENTED BUT UNVERIFIED. Previous Node 22 workflow was not reproduced under that exact runtime.
+
+VERIFIED — Build and generation diff passed. Of 113 compared files only js/main.js changed. Checked 27 local routes and 27 live HTTP responses, 1,282 internal references, 348 fragments, sitemap, robots, canonical targets, JSON-LD and 102 booking links. Four external destinations returned 200. At 375, 768 and 1280 pixels, menu and Escape, eight slide selectors, 20 gallery cards and synthetic analytics events worked. Existing hidden overflow measured the same on live home and tablet gallery. Browser console included a denied X-OneTrust-IsBot header read and datetime warnings. No cause attributed to first-party changes. A detached corporate form clone captured synthetic email locally and cancelled submission. No provider delivery, payment or email test.
+
+### Historical October record
+
+
 Date: 2026-10-26. Branch: `security/2026-10-26-audit-hardening`.
 Baseline: `cb922bec82a11ce7a8ba4840631d5388a44c350d`.
 **Mango's Photo Booth only.** This document records the local audit snapshot. The owner authorized publication on 2026-10-26; subsequent CI and live verification are recorded in `PROJECT_STATUS.md`.

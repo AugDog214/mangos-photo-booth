@@ -1,5 +1,35 @@
 # Mango's Photo Booth — SECURITY AUDIT
 
+## December 22, 2026 review of 64eb24c
+
+This section supersedes the October snapshot below. Findings describe the running site before the local patch. No release or remote settings changes were made in this review.
+
+### Architecture and exposure
+
+VERIFIED — Public static HTML, CSS and browser JavaScript. GitHub Pages builds main at the repository root with .nojekyll and a custom domain. Local Node generates service, location and blog documents. Pages serves checked-in output. No root package, Vite, npm build, accounts, first-party payment handler, Google Apps Script, spreadsheet or mail receiver in this pipeline. The 26 indexed routes plus the noindex packages redirect cover 27 documents. The checklist in scripts is a build fragment. No tracked upload service or active file input.
+
+EXISTING — 102 reservation references point to four HTTPS CheckCherry destinations. The corporate page loads the vendor widget in the page context. Its configuration request was observed and its published JavaScript contains a lead POST to the provider. No POST was sent. Rendered controls included name, company, email, phone, event dates, venue and customer address, budget, guest count, preferences and message. No card or upload input seen. The form lacks explicit action, method, native required and maxlength attributes. It relies on JavaScript. This does not establish a failed validation or an actual GET submission. Confirm failure handling with the vendor before relying on it for sensitive details.
+
+BLOCKED BY ACCESS — CheckCherry storage, private gallery access, payment processor, server validation, length limits, duplicate controls, spam filtering, retention, email delivery, spreadsheet exports and account permissions. Generic bot-related code in a vendor bundle does not establish activation. No access to private leads requested. Google Analytics cookies observed. First-party analytics uses event labels and click categories. The loopback-only holiday editor stores layout values. Google fonts, hosted images and vendor scripts remain third-party trust boundaries. No form payload logging or untrusted URL to executable DOM path found in reviewed first-party code.
+
+### Findings and CI history
+
+* P2 — GitHub alert 1 rates js/main.js line 337 high. A domain substring in any URL could count a booking. This branch only emits a GA event. It cannot authorize, redirect or transmit a form. Actual demonstrated impact is inaccurate analytics.
+* P2 — Separate Dependabot updates broke CodeQL analyze in eight PR runs. Init and analyze used 4.39.1 paired with 4.39.3 (42542029553, 42542027158), 4.39.5 (46330742899, 46330739653), 4.39.6 (49187069156, 49187064018) or 4.39.7 (50703031908, 50703026023). Job logs or check annotations confirmed version rejection. Static checks passed. Node 20 warnings were independent. PRs 11 and 12 each update only one half. PRs 3 and 8 cover checkout and setup-node.
+* VERIFIED — Of 91 visible runs, 78 succeeded, 12 failed and one Pages run was cancelled (38193208781, cause unavailable). All eight scheduled scans passed including [the latest](https://github.com/AugDog214/mangos-photo-booth/actions/runs/50877942360). Dependabot run 40381475608 failed getting job details with a missing response. Eight later update runs succeeded. Pages runs 49157963298, 49159351670 and 49159490428 built successfully and failed at Deploy to GitHub Pages. The service returned a generic retry message. No deeper cause established. [Latest deployment](https://github.com/AugDog214/mangos-photo-booth/actions/runs/49166014757) succeeded. The managed workflow owns checkout, upload-pages-artifact, upload-artifact and deploy-pages. Node runtime warnings there require upstream maintenance.
+* P2 — Main unprotected. No rulesets, deploy keys or repository webhooks returned. One admin. Default token read-only, PR approval disabled. All Actions allowed, SHA enforcement off. Secret scanning and push protection enabled, zero open secret alerts. Dependabot alerts and security updates disabled. Dependency graph NOT ASSESSED because the SBOM endpoint returned 404. Weekly Actions updates are active.
+* P2 — HTTPS enforced. Approved apex and www certificate through March 10, 2027 per Pages. HTTP apex and HTTPS www redirect to HTTPS apex. Home and corporate return public wildcard CORS and 600-second caching, suitable only for public files. No response CSP, nosniff, framing, referrer, permissions or HSTS header observed. Partial meta CSP and referrer policy remain. No script allowlist or anti-framing guarantee. No Cloudflare proxy evidenced.
+* Separate local tooling — The ignored upload prototype has no public route or CI job. It remains disabled. See private local review for advisories. No evidence of visitor exposure from those dependencies.
+
+### Scope and assurance
+
+VERIFIED — All 3,706 installed file hashes in the October receipt matched. Used the pinned guidance described below for web, API boundaries, secrets, dependency, threat, variant, sharp-edge, differential and false-positive review. GitHub Actions and gstack browse, QA, review and CSO references are outside that receipt. Used manual checklists and the existing gstack browser only. No auto-updates, scanner installation or third-party source uploads. Git 2.52.0, gh 2.89.0, Node 24.22.1, npm 11.19.1, Bun 1.3.11 YAML parser and Python 3.12 available. Dedicated scanner CLIs listed below remain unavailable on PATH. GitHub CodeQL is hosted.
+
+Pattern review of current files and 430 reachable historical text blobs found no high-confidence private credential. No tracked environment, source map, key or customer export artifact identified. This is a limited source review, not forensic evidence about provider accounts, historical traffic, media metadata or all possible secrets.
+
+### Historical October record
+
+
 Date: 2026-10-26. Scope: **Mango's Photo Booth & Entertainment only**, as corrected by the owner during the session. No comparative audit of another business is included.
 
 Baseline commit: `cb922bec82a11ce7a8ba4840631d5388a44c350d`.
