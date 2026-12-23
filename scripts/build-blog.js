@@ -64,9 +64,14 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
     }
     const related = articles.find(article => article.slug === post.related);
     const service = '../../' + post.service + (post.service.includes('#') ? '' : '/');
-    const sections = post.sections.map(([heading, ...paragraphs]) =>
-      '<section><h2>' + escapeText(heading) + '</h2>' +
-      paragraphs.map(p => '<p>' + escapeText(p) + '</p>').join('') + '</section>').join('\n');
+    const jumpNav = post.jumps ? '<nav class="city-jumps" aria-label="Jump to city or pricing">' +
+      post.jumps.map(j => '<a href="#' + escapeText(j.id) + '">' + escapeText(j.label) + '</a>').join('') + '</nav>' : '';
+    const sections = post.sections.map(([heading, ...paragraphs], i) => {
+      const jump = post.jumps?.[i];
+      const link = jump?.path ? '<p><a href="../../' + escapeText(jump.path) + '/"><u>' + escapeText(jump.cta) + '</u></a></p>' : '';
+      return (jump ? '<section class="city-stop" id="' + escapeText(jump.id) + '">' : '<section>') + '<h2>' + escapeText(heading) + '</h2>' +
+      paragraphs.map(p => '<p>' + escapeText(p) + '</p>').join('') + link + '</section>';
+    }).join('\n');
     const sourceLinks = (post.sources || []).map(({ label, url }) => {
       if (new URL(url).protocol !== 'https:') throw new Error('Expected an HTTPS source for ' + post.slug);
       return '<a href="' + escapeText(url) + '">' + escapeText(label) + '</a>';
@@ -75,7 +80,7 @@ module.exports = function buildBlog({ root, site, head, header, footer }) {
     page(post, `<article class="journal-wrap"><p class="crumb"><a href="../../">Home</a> / <a href="../">Blog</a></p>
       <header class="journal-heading"><span class="journal-category">${escapeText(post.category)}</span>
       <h1>${escapeText(post.title)}</h1><p class="journal-intro">${escapeText(post.summary)}</p>
-      <p class="journal-byline">By Mango’s Photo Booth &amp; Entertainment · <time datetime="${escapeText(post.published)}">${new Date(post.published + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}</time></p></header>
+      <p class="journal-byline">By Mango’s Photo Booth &amp; Entertainment · <time datetime="${escapeText(post.published)}">${new Date(post.published + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>${jumpNav}</header>
       <img class="journal-cover" src="../../${imagePath(post)}" width="1200" height="630" alt="${escapeText(post.alt)}">
       <div class="journal-copy">${post.linkToPlanner ? '<p><a href="../photo-booth-booking-checklist/#planner"><u>Try the interactive room planner</u></a> to compare booth positions and check the setup measurements.</p>' : ''}${sections}${sources}${related ? '<p>Read next &middot; <a href="../' + escapeText(related.slug) + '/">' + escapeText(related.title) + '</a></p>' : ''}
       <p class="journal-actions"><a class="btn btn-gold" href="${service}">${escapeText(post.cta)}</a>
