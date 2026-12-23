@@ -1,5 +1,96 @@
 [
   {
+    "slug": "southwest-florida-photo-booth-city-guide",
+    "category": "Local planning",
+    "title": "Looking for a Photo Booth Near You in Southwest Florida?",
+    "summary": "Mango’s Photo Booth & Entertainment is based in Fort Myers. We bring the booth to your venue in Fort Myers, Cape Coral, Naples, Marco Island, Estero and Bonita Springs. Pick your city for a question to ask before you book.",
+    "cover": "three-hour-wedding-photo-booth",
+    "alt": "Guests posing with props at a wedding photo booth",
+    "service": "#packages",
+    "cta": "Compare packages",
+    "sections": [
+      [
+        "Fort Myers • When should the booth open at a downtown reception?",
+        "Take a look at the stretch of time between dinner and the last dance. If your River District wedding starts at five but your guests spend the first two hours at the ceremony and a seated dinner, a three-hour rental starting at five could end just as the dance floor fills up.",
+        "Try a 7 to 10 p.m. window instead. Invite grandparents and family groups over while the tables are being cleared, then let friends come back between songs. Ask the venue whether we can set up before dinner and open later."
+      ],
+      [
+        "Cape Coral • Will a photo booth fit on my lanai?",
+        "For a canal-side birthday party, measure the space with the patio furniture where you plan to leave it. A ten-foot wall can look just right until someone slides a chair back or opens the door to the pool.",
+        "Our usual layout starts with an eight-foot backdrop and a foot on each side. The selfie station sits about five feet in front of the backdrop. Allow another two feet to the table, which is two feet deep. That’s roughly ten by nine feet before you add a waiting area.",
+        "Send a photo from the sliding doors and another facing the house. We can talk through a custom layout and an indoor backup if the patio is exposed."
+      ],
+      [
+        "Naples • How can a gala recognize sponsors without covering the photo?",
+        "At a Naples country club fundraiser, imagine six guests standing shoulder to shoulder. If the only sponsor logo is in the middle of the backdrop, that group may cover it completely.",
+        "Try a 4×6 portrait with the charity’s name at the top and a small “Photos courtesy of” credit in the bottom border. Ask to see a sample with people in it. Hand it to someone across the table and see if they can read both names."
+      ],
+      [
+        "Marco Island • Where should the booth go after a beach ceremony?",
+        "Walk the route your guests will take from the beach to cocktails and then into the resort ballroom. A terrace can feel like the center of the party at sunset and be empty by the first dance.",
+        "If most of the evening happens indoors, consider a spot just inside the ballroom, visible from the doors and clear of the seating chart. Ask the coordinator to point out the entrance guests will use if the ceremony moves indoors. Would they still pass the booth?"
+      ],
+      [
+        "Estero • When can graduating friends take a group photo?",
+        "At an Estero graduation party, your graduate might be greeting relatives just as their teammates are heading out for another celebration. Give everyone a time to aim for. Put “Team photos at 3:30” in the group chat before the party.",
+        "For an open house, try three short rounds. Start with family, call the team over while everyone’s there, then leave time for friends to make their own groups. If several families are hosting together, agree on a shared print design before you send in the names."
+      ],
+      [
+        "Bonita Springs • How many favors should a clubhouse party plan for?",
+        "For a Bonita Springs community dinner, count the people who want a keepsake. A couple might share one photo on the refrigerator but want a keychain for each set of keys. Ask about that preference when you collect RSVPs.",
+        "At Mango’s, the additional guest-count charge applies exclusively to keychains for events exceeding 50 guests. If you expect 65 people, let us know and request the keychain option as a separate line on your quote."
+      ],
+      [
+        "What does a Southwest Florida photo booth rental cost?",
+        "Mango’s Luxury Experience starts at $550 for three hours. It includes a professional attendant, unlimited on-site prints, a custom photo template, a standard backdrop, a private online gallery, complimentary Southwest Florida travel, setup and breakdown.",
+        "Whether you’re planning a wedding, corporate celebration, birthday or community gathering, we can customize your photo booth experience around your venue and guests."
+      ]
+    ],
+    "published": "2026-12-23",
+    "jumps": [
+      {
+        "label": "Fort Myers",
+        "id": "fort-myers",
+        "path": "photo-booth-fort-myers",
+        "cta": "Fort Myers photo booth rentals"
+      },
+      {
+        "label": "Cape Coral",
+        "id": "cape-coral",
+        "path": "photo-booth-cape-coral",
+        "cta": "Cape Coral photo booth rentals"
+      },
+      {
+        "label": "Naples",
+        "id": "naples",
+        "path": "photo-booth-naples",
+        "cta": "Naples photo booth rentals"
+      },
+      {
+        "label": "Marco Island",
+        "id": "marco-island",
+        "path": "photo-booth-marco-island",
+        "cta": "Marco Island photo booth rentals"
+      },
+      {
+        "label": "Estero",
+        "id": "estero",
+        "path": "birthdays",
+        "cta": "Explore party packages"
+      },
+      {
+        "label": "Bonita Springs",
+        "id": "bonita-springs",
+        "path": "blog/prints-magnets-or-keychains",
+        "cta": "Compare prints, magnets and keychains"
+      },
+      {
+        "label": "Pricing",
+        "id": "pricing"
+      }
+    ]
+  },
+  {
     "slug": "photo-booth-worth-it",
     "category": "Event planning",
     "title": "Is a Photo Booth Worth It for Your Event?",
