@@ -65,10 +65,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" />
 
 <!-- Preload the first hero image (Largest Contentful Paint) so it isn't discovered late as a CSS background -->
-<link rel="preload" as="image" fetchpriority="high" href="assets/hero-christmas-2026.webp" />
+<link rel="preload" as="image" fetchpriority="high" href="assets/hero-wedding-215723.webp" />
 
 <link rel="stylesheet" href="css/styles.css?v=20261213-brands4" />
-<link rel="stylesheet" href="css/holiday.css?v=20261115-no-gift" />
 
 <!-- ============================================================
      STRUCTURED DATA — Local business + offers (Google rich results)
@@ -130,7 +129,7 @@
   "makesOffer": [
     { "@type": "Offer", "name": "Mango's Luxury Experience", "price": "550", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "3 hours of open-air booth service, unlimited on-site prints, your choice of 2x6 or 4x6 print size, 1 custom template, themed props, standard backdrop, on-site attendant, private online gallery, and free travel across Southwest Florida.", "itemOffered": { "@type": "Service", "name": "Mango's Luxury Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
     { "@type": "Offer", "name": "Mango's Platinum Experience", "price": "650", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "Everything in the Mango's Luxury Experience plus animated GIF creation, a skin-perfecting beauty filter, an upgraded deluxe backdrop of your choice, both 2x6 and 4x6 print sizes, and 2 custom template designs. Our most popular package.", "itemOffered": { "@type": "Service", "name": "Mango's Platinum Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Southwest Florida"] } },
-    { "@type": "Offer", "name": "Mango's Big Kahuna Experience", "price": "1400", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "Our premier all-inclusive package: the full Mango's Platinum Experience with animated GIF creation, a VIP red-carpet entrance with gold stanchions and ropes, a deluxe or premium custom backdrop, a live keychain or magnet station, a Mango Memory Frame loaded with all your photos, and a custom decor enhancement (balloons, arch, or florals).", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Marco Island", "Estero", "Bonita Springs", "Southwest Florida"] } }
+    { "@type": "Offer", "name": "Mango's Big Kahuna Experience", "price": "1400", "priceCurrency": "USD", "url": "https://mangosphotobooth.com/#packages", "availability": "https://schema.org/InStock", "description": "Our premier all-inclusive package: the full Mango's Platinum Experience with animated GIF creation, a VIP red-carpet entrance with gold stanchions and ropes, a deluxe or premium custom backdrop, a live keychain or magnet station, a Mango Memory Frame loaded with all your photos, and a custom decor enhancement (an arch or florals).", "itemOffered": { "@type": "Service", "name": "Mango's Big Kahuna Experience Photo Booth Rental", "serviceType": "Photo booth rental", "areaServed": ["Fort Myers", "Naples", "Cape Coral", "Marco Island", "Estero", "Bonita Springs", "Southwest Florida"] } }
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -223,10 +222,9 @@
 <!-- ============================================================
      HERO
      ============================================================ -->
-<section class="hero hero-holiday" id="top" data-analytics-section="hero">
+<section class="hero" id="top" data-analytics-section="hero">
   <div class="hero-stage" aria-hidden="true">
-    <div class="hero-slide is-active" style="background-image:url('assets/hero-christmas-2026.webp'); --hero-pos:center 65%; --hero-pos-mobile:42% center;"></div>
-    <div class="hero-slide" style="background-image:url('assets/hero-wedding-215723.webp'); --hero-pos:center 48%; --hero-pos-mobile:36% center;"></div>
+    <div class="hero-slide is-active" style="background-image:url('assets/hero-wedding-215723.webp'); --hero-pos:center 48%; --hero-pos-mobile:36% center;"></div>
     <div class="hero-slide" style="background-image:url('assets/hero-networking-beast-team.jpg'); --hero-pos:center 48%; --hero-pos-mobile:center 45%;"></div>
     <div class="hero-slide" style="background-image:url('assets/hero-wedding-181529.webp'); --hero-pos:center 42%; --hero-pos-mobile:center 38%;"></div>
     <div class="hero-slide" style="background-image:url('assets/event-party-friends-02.webp'); --hero-pos:center 45%; --hero-pos-mobile:center 42%;"></div>
@@ -242,23 +240,27 @@
   </div>
 
   <div class="hero-inner" id="hero-inner">
-    <h1 class="hero-title" id="holiday-headline">The holidays are around the corner, <span>DON&rsquo;T PANIC!</span> We have you covered.</h1>
-    <h2 class="holiday-subtitle" id="holiday-subtitle">Check out our holiday availability.</h2>
-    <h3 class="holiday-description" id="holiday-description">We have our NEW inventory of holiday-themed backdrops, animated welcome screens, and custom photo strip overlays.</h3>
+    <h1 class="hero-title">
+      The Party Ends<br /><span class="t-italic text-gradient-gold">The memories won&rsquo;t</span>
+    </h1>
+    <p class="hero-sub">
+      Luxury photo booth experiences that elevate your event and leave a lasting impression.
+      You bring the people, we&rsquo;ll bring the unforgettable.
+    </p>
     <div class="hero-actions">
-      <a class="btn btn-gold snowcap" href="https://mangos-photo-booth-and-entertainment.checkcherry.com/reservation" target="_blank" rel="noopener noreferrer" data-loc="holiday-hero">Check Holiday Availability</a>
+      <a class="btn btn-gold btn-packages" href="#packages" data-analytics-action="view-packages" data-loc="hero">View Packages</a>
+      <a class="btn btn-ghost" href="#how" data-analytics-action="how-it-works" data-loc="hero">How It Works</a>
     </div>
   </div>
 
   <div class="hero-dots" id="hero-dots" role="group" aria-label="Choose a hero moment">
-    <button class="hero-dot is-active" type="button" data-i="0" aria-label="Show Christmas photo booth props" aria-pressed="true"></button>
-    <button class="hero-dot" type="button" data-i="1" aria-label="Show wedding guests celebrating with photo booth props" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="2" aria-label="Show the Networking Beast photo booth team" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="3" aria-label="Show the Happily Ever After flower wall" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="4" aria-label="Show a photo booth group portrait" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="5" aria-label="Show guests enjoying the Networking Beast photo booth" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="6" aria-label="Show a PopStroke gold-backdrop celebration" aria-pressed="false"></button>
-    <button class="hero-dot" type="button" data-i="7" aria-label="Show the Networking Beast photo booth in action" aria-pressed="false"></button>
+    <button class="hero-dot is-active" type="button" data-i="0" aria-label="Show wedding guests celebrating with photo booth props" aria-pressed="true"></button>
+    <button class="hero-dot" type="button" data-i="1" aria-label="Show the Networking Beast photo booth team" aria-pressed="false"></button>
+    <button class="hero-dot" type="button" data-i="2" aria-label="Show the Happily Ever After flower wall" aria-pressed="false"></button>
+    <button class="hero-dot" type="button" data-i="3" aria-label="Show a photo booth group portrait" aria-pressed="false"></button>
+    <button class="hero-dot" type="button" data-i="4" aria-label="Show guests enjoying the Networking Beast photo booth" aria-pressed="false"></button>
+    <button class="hero-dot" type="button" data-i="5" aria-label="Show a PopStroke gold-backdrop celebration" aria-pressed="false"></button>
+    <button class="hero-dot" type="button" data-i="6" aria-label="Show the Networking Beast photo booth in action" aria-pressed="false"></button>
   </div>
 
   <aside class="hero-social" aria-label="Follow Mango's Photo Booth on social media">
@@ -470,7 +472,7 @@
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Deluxe or premium custom backdrop</li>
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Live keychain or magnet station</li>
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Mango Memory Frame: a digital picture frame loaded with all your photos</li>
-        <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Custom d&eacute;cor &mdash; balloons, arch, or florals</li>
+        <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Custom d&eacute;cor &mdash; an arch or florals</li>
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Skin-perfecting beauty filter</li>
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Animated GIF creation</li>
         <li><span class="pkg2-ic yes" aria-hidden="true">&#10003;</span>Both print sizes + 2 template designs</li>
@@ -894,7 +896,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=20261128-anchor" defer></script>
-<script src="js/holiday.js?v=20261115-no-gift" defer></script>
+<script src="js/main.js?v=20270101-hero" defer></script>
 </body>
 </html>
